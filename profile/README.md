@@ -48,6 +48,6 @@ Use of all delivered repositories is governed by the [PigSaaS Terms of Service &
 
 - **Product Ecosystem**: [PigSaaS](https://pigsaas.com) — Commercial starter kits & documentation
 - **Engineering Studio**: [NLAN AI](https://nlan.ai) — Product R&D and AI tooling
-- **Operating Company**: [PhoenixMake](https://phoenixmake.com) (Phoenix Make LLC, Delaware, United States)
+- **Operating Company**: [PhoenixMake](https://phoenixmake.com) (Phoenix Make LLC, United States)
 - **Support & Security**: [hello@pigsaas.com](mailto:hello@pigsaas.com) · [Customer Tickets](https://pigsaas.com/dashboard/tickets)
 - **Billing & Licensing**: [hello@phoenixmake.com](mailto:hello@phoenixmake.com)
