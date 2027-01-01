@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 128" role="img" aria-label="PigSaaS">
+<path fill="#3f80ed" d="M2 72C2 45 18 25 45 19L93 8a40 40 0 0 1 18 78l-68 15q-9 2-9 11a16 16 0 0 1-32 0Z"/>
+<g transform="rotate(-12 76 55)" fill="#fff" stroke-linecap="round">
+<g>
+<rect x="45" y="41" width="20" height="28" rx="10"/>
+<rect x="87" y="41" width="20" height="28" rx="10"/>
+</g>
+</g>
+</svg>
